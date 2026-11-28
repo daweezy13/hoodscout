@@ -5044,7 +5044,7 @@
 "name": "Robinhood Monkey",
 "symbol": "RobinhoodMon",
 "max": 5555,
-"minted": 2369
+"minted": 3417
 },
 "0x1b9b8a7f5caed351548b82016099660dad28e718": {
 "name": "Foxora",
@@ -5404,7 +5404,7 @@
 "name": "Enter The Manga",
 "symbol": "ETM",
 "max": 2222,
-"minted": 375
+"minted": 1000
 },
 "0x0025a8cc345825aa7bd7898191bf0b910bb3dc38": {
 "name": "Toad Gobs",
@@ -5441,5 +5441,65 @@
 "symbol": "ox",
 "max": 6666,
 "minted": 223
+},
+"0x8255af21c84a0e5ec1cc3a370e30a97dc7f11449": {
+"name": "Muse World",
+"symbol": "MUSE",
+"max": 3333,
+"minted": 3333
+},
+"0x11acd627d132d3ee0c6f2090caab4794cb11b1ac": {
+"name": "RH City Gangs",
+"symbol": "RH CITY GANG",
+"max": 3000,
+"minted": 1287
+},
+"0xa69c32a85a040967a41ff83d7ed10ee631156f19": {
+"name": "Feather Games",
+"symbol": ".",
+"max": 1000,
+"minted": 554
+},
+"0xaf44b02dcd2e352240778f726fe7b17384ef789c": {
+"name": "Outcowl",
+"symbol": "COWL",
+"max": 1111,
+"minted": 575
+},
+"0x1d4225ce6287a07583224fd3709aa8e94424fdd6": {
+"name": "NEONTOKYO",
+"symbol": "NEONT",
+"max": 1000,
+"minted": 324
+},
+"0x7915225bd104daa67c53eb716330c6770534840d": {
+"name": "LOCKED IN",
+"symbol": "In",
+"max": 10000,
+"minted": 3749
+},
+"0xcfec764bdcd5bb7c6ed860045488478083fbe849": {
+"name": "The Boys",
+"symbol": "BOYS",
+"max": 333,
+"minted": 333
+},
+"0x785592375b7a996737a97b0a835cc5860de2fb78": {
+"name": "VISTAS",
+"symbol": "VISTA",
+"max": 1000,
+"minted": 283
+},
+"0x07188740aef2a760aaa5d19cee0647d2bf67a4a0": {
+"name": "The Emerald Coven",
+"symbol": "COVEN",
+"max": 1500,
+"minted": 1193
+},
+"0x47f6162635a27340a4f974096dd9404a7765732e": {
+"name": "Christmas Mutant Apes",
+"symbol": "CMA",
+"max": 1111,
+"minted": 232
 }
 }
