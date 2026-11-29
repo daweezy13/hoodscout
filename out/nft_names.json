@@ -5501,5 +5501,77 @@
 "symbol": "CMA",
 "max": 1111,
 "minted": 232
+},
+"0xf3ba8de38cd38c5653d454810a99097bb9189347": {
+"name": "DEDICATED",
+"symbol": "de",
+"max": 2333,
+"minted": 800
+},
+"0x8f3f766e133f605084a320daa180d624afed495c": {
+"name": "OUTLAWS: THIRD WAVE",
+"symbol": "ouve",
+"max": 4444,
+"minted": 553
+},
+"0xfb55c807944e20550f921edc80b92c110d3e95ae": {
+"name": "The Hooded Agents",
+"symbol": "THA",
+"max": 3000,
+"minted": 187
+},
+"0x34f517693b4376d0f87090240cac4b3380dcb94c": {
+"name": "Kismo Eclipse",
+"symbol": "KE",
+"max": 555,
+"minted": 185
+},
+"0x12b7dfe27ec2951e71afdab00693f31b0fa06a5c": {
+"name": "PlunderPort",
+"symbol": "pp",
+"max": 3333,
+"minted": 181
+},
+"0x253736a0f8b199254c0c125026bf5a251ed4cff6": {
+"name": "OUTLAWS THIRD WAVE",
+"symbol": "OW",
+"max": 4444,
+"minted": 180
+},
+"0xa623364995f43c8a50b2446967d255cfd241ab4c": {
+"name": "OUTLAWS THIRD WAVE",
+"symbol": "OUTLAWS: THI",
+"max": 4444,
+"minted": 189
+},
+"0x9ff071b5190d52c610bd6170122fd7f5ffa5a9d2": {
+"name": "The Hooded Agents",
+"symbol": "t",
+"max": 3000,
+"minted": 118
+},
+"0x2220ca3240b0338f9a270f476a8050513f3828e7": {
+"name": "PlunderPort -Mint Pass",
+"symbol": "PlunderPort",
+"max": 3333,
+"minted": 117
+},
+"0xcb82abb8ddd4e38887ab58b18c30e8db09103ffd": {
+"name": "OUTLAWS THIRD WAVE",
+"symbol": "OTW",
+"max": 4444,
+"minted": 114
+},
+"0xdc26a8824eb2a30f3b2e14155cfd3fa8e9024b01": {
+"name": "PlunderPort RH",
+"symbol": "PPRH",
+"max": 3333,
+"minted": 108
+},
+"0xb5d558aa8b37bfc69f9e50d7e07bc957f7b3b556": {
+"name": "OUTLAWS THIRD WAVE RH",
+"symbol": "OTR",
+"max": 4444,
+"minted": 107
 }
 }
