@@ -5573,5 +5573,77 @@
 "symbol": "OTR",
 "max": 4444,
 "minted": 107
+},
+"0xc56414738e5cf49be5865840cc4f12ac4e15edfa": {
+"name": "Weens on Robinhood",
+"symbol": "WOR",
+"max": 1616,
+"minted": 1616
+},
+"0x292216b8a0dab17f8734c041820f35c834901af8": {
+"name": "BlokyzPunks",
+"symbol": "BLP",
+"max": null,
+"minted": 1284
+},
+"0x69d8891866b2700f64adba2e02c930f945867020": {
+"name": "test1",
+"symbol": "xyz",
+"max": 10000,
+"minted": 1521
+},
+"0x3d342a3c191f305e4b68f719c03cc54acc71ae7c": {
+"name": "BOBs",
+"symbol": "BOBs",
+"max": 3333,
+"minted": 2835
+},
+"0x9fd2051952cb258c3cb43c5fa9c813087b7dd178": {
+"name": "Cyber Samurai",
+"symbol": "CSAM",
+"max": 10000,
+"minted": 10000
+},
+"0x11242d3c647b6a9d0044f87ef1b47e2a783c1ff0": {
+"name": "Sphynx Guardians",
+"symbol": "sphynx",
+"max": 1111,
+"minted": 549
+},
+"0x65107da59b9d2ed794a91d1adab17649714b5770": {
+"name": "WASTELAND SKULLS RH",
+"symbol": "WASTELAND SK",
+"max": 2222,
+"minted": 454
+},
+"0x3819e07689aa5f8c2dbcac350e4601afb830f2ce": {
+"name": "drop14",
+"symbol": "drop14",
+"max": 10000,
+"minted": 608
+},
+"0xda7409d757277994f30a01966b2b4185af9a7b88": {
+"name": "drop12",
+"symbol": "drop12",
+"max": 10000,
+"minted": 605
+},
+"0x378280853c7d004bd56503b6e436cb503d26d8b6": {
+"name": "drop11",
+"symbol": "drop11",
+"max": 10000,
+"minted": 608
+},
+"0xb11300f82823c44a85f8943100d61bfe7f1d5502": {
+"name": "Galaxy Cats",
+"symbol": "GCS",
+"max": 1111,
+"minted": 246
+},
+"0x2e0b1036787a05b2002b47233a3073a00128134a": {
+"name": "drop13",
+"symbol": "drop13",
+"max": 10000,
+"minted": 700
 }
 }
