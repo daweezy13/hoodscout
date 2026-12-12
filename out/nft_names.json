@@ -1951,7 +1951,7 @@
 "name": "Uniswap V3 Positions NFT-V1",
 "symbol": "UNI-V3-POS",
 "max": null,
-"minted": 974037
+"minted": 995193
 },
 "0x29f9fb2af2bba71e9aa6016967df4e79b70092f9": {
 "name": "Pixel Characters (PC)",
@@ -5645,5 +5645,64 @@
 "symbol": "drop13",
 "max": 10000,
 "minted": 700
+},
+"0x3d46c761a77470f80224eabc1541287f6a904b81": {
+"name": "MOODLINGS ",
+"symbol": "MOOD",
+"max": 10000,
+"minted": 10000
+},
+"0xf7ca7d0583fe2ab90b3905e592352a2812a90798": {
+"name": "Robo Hood RH",
+"symbol": "RHH",
+"max": 2222,
+"minted": 1748
+},
+"0x8a5106556bd83f5a263338d29b655443f911d143": {
+"name": "Chaos Society",
+"symbol": "CHSO",
+"max": 2000,
+"minted": 647
+},
+"0x16d788b0aca11248134859ab1753b5dad0c871ee": {
+"name": "DoNgSoCKs, no AbS",
+"symbol": "noAbS",
+"max": null
+},
+"0x622c11c8caa295e6104590f2be301917bf67833b": {
+"name": "drop4",
+"symbol": "drop4",
+"max": 9888,
+"minted": 512
+},
+"0x3cb7a2d69799703130c10bbcec22d4f7ddbd82d1": {
+"name": "testtest",
+"symbol": "test",
+"max": 10000,
+"minted": 234
+},
+"0xead9243a3f36f3b97c4adff295fde359ec397664": {
+"name": "Knitfallo Rh",
+"symbol": "Knifallorho",
+"max": 2222,
+"minted": 1010
+},
+"0xf48b71faf55673c4b8f6962b307bd93c04c80f4d": {
+"name": "Patron Labs",
+"symbol": "PATRON",
+"max": 3333,
+"minted": 871
+},
+"0x645d5f65bb94e0ffa109c70c23b1597e074c106e": {
+"name": "Nogada Kn1840 1211",
+"symbol": "NGT",
+"max": 10000,
+"minted": 200
+},
+"0x3585b93613dbc65ed54441f4d2a9b3edbebe604a": {
+"name": "Nogada Kn1830 1211",
+"symbol": "NGT",
+"max": 10000,
+"minted": 200
 }
 }
