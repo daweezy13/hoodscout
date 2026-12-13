@@ -1345,6 +1345,14 @@
       "liq": 0.00040389898538184
     },
     {
+      "addr": "0x054a9838c4c36af7801922cabdc3006597f938c3",
+      "sym": "Marvin",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T05:09:05Z",
+      "fdv": 385009.7303,
+      "liq": 30170.4853
+    },
+    {
       "addr": "0x054add59c5fd2a5a5e04a50ebfbafb84cad79133",
       "sym": "Airwa",
       "dex": "robinswap",
@@ -4357,8 +4365,8 @@
       "sym": "KOMP",
       "dex": "pons-v2-dex",
       "born": "2026-12-10T02:43:23Z",
-      "fdv": 176698.025204799,
-      "liq": 29865.7925
+      "fdv": 190389.21145452,
+      "liq": 31070.4261
     },
     {
       "addr": "0x116a59844b9958b6c7dd808dd8f94921ccfb7cbc",
@@ -6265,6 +6273,14 @@
       "liq": 6358.8471
     },
     {
+      "addr": "0x1a31e8c44a285935db3884821f71f1644d6b1041",
+      "sym": "DCTY",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T10:58:01Z",
+      "fdv": 579165.5262,
+      "liq": 30.5571
+    },
+    {
       "addr": "0x1a3485fdc38a7a317f84754b67f2ff3de4d3c3d4",
       "sym": "LOOP",
       "dex": "pons-v2",
@@ -6703,6 +6719,14 @@
       "born": "2026-11-05T23:39:26Z",
       "fdv": 5843.287939,
       "liq": 5836.3514
+    },
+    {
+      "addr": "0x1c4e73029b477f27040d7265b1d679aff6c8eebd",
+      "sym": "CLAWDE",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T13:03:19Z",
+      "fdv": 0.02646924774,
+      "liq": 0.02896770155
     },
     {
       "addr": "0x1c581f724bde9426adfbb9c69a2046bd76b80c80",
@@ -7649,6 +7673,14 @@
       "liq": 0.0
     },
     {
+      "addr": "0x1fff4436446f2231fda31871be1a95df8fc1c288",
+      "sym": "Pois",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T15:33:37Z",
+      "fdv": 323262.8366,
+      "liq": 46.0549
+    },
+    {
       "addr": "0x200115162bfbd3c4f089b0476c3f2989b7e03e50",
       "sym": "WISP",
       "dex": "pons-v2-dex",
@@ -8453,8 +8485,8 @@
       "sym": "ENCLAUS",
       "dex": "pons-v2-dex",
       "born": "2026-12-02T15:58:04Z",
-      "fdv": 44095.79815,
-      "liq": 14812.3394
+      "fdv": 55606.23075,
+      "liq": 16701.4151
     },
     {
       "addr": "0x23a51c6bb80a8ae76244e6947ac346c9dd8703e9",
@@ -8913,6 +8945,14 @@
       "liq": 15114.2006
     },
     {
+      "addr": "0x25cb1c5588ae85571f97154819606ae83592af92",
+      "sym": "CLAWDE",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T18:14:06Z",
+      "fdv": 0.06489406634,
+      "liq": 0.1463
+    },
+    {
       "addr": "0x25d20e0ee04a496e0378690258d2aac1902dddb4",
       "sym": "KAIMO",
       "dex": "easya-kickstart-robinhood",
@@ -9113,6 +9153,14 @@
       "liq": 16533.1917
     },
     {
+      "addr": "0x26f276990743150b91743c633d35baa931090138",
+      "sym": "TripleT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T06:22:41Z",
+      "fdv": 184966.402636555,
+      "liq": 30.9957
+    },
+    {
       "addr": "0x26f476eed515ae886fc3f24540551138ba567f93",
       "sym": "SOL",
       "dex": "clanker-robinhood",
@@ -9239,6 +9287,14 @@
       "born": "2026-10-12T23:42:12Z",
       "fdv": 201362.3578,
       "liq": 53679.0309
+    },
+    {
+      "addr": "0x2790dfa7331ed71f2ba55377fcc31d4d9755f6d1",
+      "sym": "CALYPSO",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T15:04:08Z",
+      "fdv": 0.02100973334,
+      "liq": 0.01310235631
     },
     {
       "addr": "0x27a0d77264b4bb4bc46f435c63b1f8068cc833d3",
@@ -9873,6 +9929,14 @@
       "liq": 2336.6026
     },
     {
+      "addr": "0x2b36a936f41ac6cadc0a374e82f2a0401887c2c6",
+      "sym": "GTA6",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T11:07:03Z",
+      "fdv": 435399.3657,
+      "liq": 33.7736
+    },
+    {
       "addr": "0x2b370621e7b00c68cf0e0417adeeaa1fc7287ba3",
       "sym": "MEMEZ",
       "dex": "bankr-robinhood",
@@ -10030,7 +10094,7 @@
       "dex": "pancakeswap-v3-robinhood",
       "born": "2026-09-30T20:39:53Z",
       "fdv": 1002603094.9,
-      "liq": 181.7675
+      "liq": 182.4638
     },
     {
       "addr": "0x2bf78d3dc6b2222bcbfe8c712c9c33120b3058bc",
@@ -10125,8 +10189,8 @@
       "sym": "2",
       "dex": "pons-v2-dex",
       "born": "2026-11-27T21:20:58Z",
-      "fdv": 14595.13438,
-      "liq": 9289.2802
+      "fdv": 22558.73733,
+      "liq": 12096.3183
     },
     {
       "addr": "0x2c8b8374c29eacdf8fda07506dd80c288c4567bc",
@@ -11953,6 +12017,14 @@
       "liq": 30589.6293
     },
     {
+      "addr": "0x33f885477ea3405d9d7e5667c207620495014d60",
+      "sym": "FOLD",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T17:23:40Z",
+      "fdv": 57954.13929,
+      "liq": 21.1999
+    },
+    {
       "addr": "0x33f94a750c646dc6f213471a765b05b678df07a8",
       "sym": "PACKZ",
       "dex": "easya-kickstart-robinhood",
@@ -12079,6 +12151,14 @@
       "born": "2026-09-14T11:03:56Z",
       "fdv": 118355442.8,
       "liq": 12968624.8759
+    },
+    {
+      "addr": "0x34916e6d79c15005f8ed4a9296d34ed60967c4c3",
+      "sym": "BEAT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T07:18:02Z",
+      "fdv": 0.02432452508,
+      "liq": 0.01687463333
     },
     {
       "addr": "0x349be69798afb7c89ec5482af44f526259ab38f9",
@@ -12785,6 +12865,14 @@
       "liq": 10980.5876
     },
     {
+      "addr": "0x380b5636bbb7e534a88a190597f71f61687c1b8d",
+      "sym": "BUY",
+      "dex": "pons-v2-dex",
+      "born": "2026-10-13T17:18:42Z",
+      "fdv": 75504.25716,
+      "liq": 21549.3558
+    },
+    {
       "addr": "0x380bdef1c79a1975eddd5f960a61a7872e16af3d",
       "sym": "BB",
       "dex": "uniswap-v3-robinhood",
@@ -13151,6 +13239,14 @@
       "born": "2026-10-16T16:27:42Z",
       "fdv": 21387.45541,
       "liq": 44438.318
+    },
+    {
+      "addr": "0x39cb87897b4d6f4cf63e57b6bd41b3b4a94484c3",
+      "sym": "Tether USD",
+      "dex": "clanker-robinhood",
+      "born": "2026-12-12T11:38:41Z",
+      "fdv": 3.635354101e-08,
+      "liq": 3.598997048e-08
     },
     {
       "addr": "0x39cdad49c4648d19c191b38ef256a09e059bb058",
@@ -14527,6 +14623,14 @@
       "born": "2026-09-22T12:17:55Z",
       "fdv": 6770.635753,
       "liq": 6817.3194
+    },
+    {
+      "addr": "0x40482f3a6b21351ccc491b5f882e9b6a821ac800",
+      "sym": "MOONCAT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T16:50:40Z",
+      "fdv": 454385.7565,
+      "liq": 34.9432
     },
     {
       "addr": "0x4052ec9044a992bca17529d9893b022753131e18",
@@ -16665,6 +16769,14 @@
       "liq": 5412.4558
     },
     {
+      "addr": "0x49e02188d8f2cbae7061e3606745fad0ec098bc5",
+      "sym": "CASHFROG",
+      "dex": "uniswap-pools-trade",
+      "born": "2026-08-05T17:36:30Z",
+      "fdv": 4320.500752,
+      "liq": 4419.0608
+    },
+    {
       "addr": "0x49fb40fc3730bc55c37429e1f01f9e433e32b306",
       "sym": "AB",
       "dex": "easya-kickstart-robinhood",
@@ -17047,6 +17159,14 @@
       "born": "2026-09-16T11:30:49Z",
       "fdv": 6215.817571,
       "liq": 11329.4367
+    },
+    {
+      "addr": "0x4ba3c54e8803a287edd810b15868e7b08268836c",
+      "sym": "HIM",
+      "dex": "uniswap-pools-trade",
+      "born": "2026-08-06T19:28:02Z",
+      "fdv": 4633.928982,
+      "liq": 8952.1733
     },
     {
       "addr": "0x4ba8efd10046c9d421d6248059aae66ed549cbdd",
@@ -17753,6 +17873,14 @@
       "liq": 0.0
     },
     {
+      "addr": "0x4e9ef4a4f7ab0376c105547f0ced94b82fbbd171",
+      "sym": "Wow",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T14:29:05Z",
+      "fdv": 0.02718445355,
+      "liq": 0.01807544711
+    },
+    {
       "addr": "0x4ea005168d7f09a7a0ba9d1def21a479950e44c2",
       "sym": "COST",
       "dex": "ekubo-v3-robinhood",
@@ -18241,6 +18369,14 @@
       "liq": 26511.2081
     },
     {
+      "addr": "0x5040ad54479ade0ebdb4512447944107fe457973",
+      "sym": "\u054d\u1cbd\u13a0T",
+      "dex": "clanker-robinhood",
+      "born": "2026-12-12T10:41:49Z",
+      "fdv": 0.0003626709679,
+      "liq": 0.0003589108633
+    },
+    {
       "addr": "0x505886a2a77dee23b4cef13903c846b8ed6e2017",
       "sym": "musebook",
       "dex": "uniswap-v2-robinhood",
@@ -18479,6 +18615,14 @@
       "born": "2026-08-19T00:44:17Z",
       "fdv": 573193993.807412,
       "liq": 2296860.1264
+    },
+    {
+      "addr": "0x51342a688211ec6dc34191db154a7042bf0efc06",
+      "sym": "BEAT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T17:01:22Z",
+      "fdv": 0.01868542562,
+      "liq": 0.01812994298
     },
     {
       "addr": "0x51377fe2ad6137e323500c9db71bb63b867cecab",
@@ -18927,6 +19071,14 @@
       "born": "2026-07-20T14:17:57Z",
       "fdv": 3464.675595,
       "liq": 3540.2622
+    },
+    {
+      "addr": "0x52e76fd3dfdf22f060c5f19c4da929394660ddca",
+      "sym": "TA",
+      "dex": "uniswap-v3-robinhood",
+      "born": "2026-12-12T01:25:57Z",
+      "fdv": 51233.59474,
+      "liq": 22.6619
     },
     {
       "addr": "0x52f21e7141c80e5ed10f16a63b95854f02b48268",
@@ -20945,6 +21097,14 @@
       "liq": 7441.3173
     },
     {
+      "addr": "0x5bb1f6b211e993baa8c082f4fccfbb61929629cb",
+      "sym": "MOONCAT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T18:09:04Z",
+      "fdv": 13442.74412,
+      "liq": 12663.2891
+    },
+    {
       "addr": "0x5bbdb95b8971bab2ca90021d16e595570a1caf4f",
       "sym": "OMHD",
       "dex": "virtuals-robinhood",
@@ -20991,6 +21151,14 @@
       "born": "2026-12-03T18:16:34Z",
       "fdv": 10258.29913,
       "liq": 7538.3706
+    },
+    {
+      "addr": "0x5be82036e5cc3f59181a4cc41a7455a57bac6f91",
+      "sym": "CALYPSO",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T03:12:36Z",
+      "fdv": 0.0128499909,
+      "liq": 57132.3338
     },
     {
       "addr": "0x5bf09b9e2b62384676abd64fda6bb58452cb973c",
@@ -21213,8 +21381,8 @@
       "sym": "UBOT",
       "dex": "uniswap-pools-trade",
       "born": "2026-10-08T04:25:21Z",
-      "fdv": 3708.731643,
-      "liq": 3681.11
+      "fdv": 3743.774902,
+      "liq": 3789.4717
     },
     {
       "addr": "0x5cc643971f6cb8714004ffd8d750cf0e88136e39",
@@ -21623,6 +21791,14 @@
       "born": "2026-09-01T14:09:52Z",
       "fdv": 22880.80564,
       "liq": 19585.0537
+    },
+    {
+      "addr": "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a",
+      "sym": "AUSPEX",
+      "dex": "pons-v2-dex",
+      "born": "2026-12-08T19:26:04Z",
+      "fdv": 30831.5966044719,
+      "liq": 13057.1753
     },
     {
       "addr": "0x5f18b02b8320ef1c5b7d7a5a8bad482a767f4716",
@@ -22241,6 +22417,14 @@
       "liq": 6818.2135
     },
     {
+      "addr": "0x61e9f7cfa7f5bad196f6d5961110c0391655f05f",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-13T00:57:07Z",
+      "fdv": 125168513.38,
+      "liq": 43686099.031
+    },
+    {
       "addr": "0x61f7228f14f7ea6d0d0397d08eac1599a21c0eb6",
       "sym": "GOH",
       "dex": "pons-v2",
@@ -22367,6 +22551,14 @@
       "born": "2026-11-28T07:03:38Z",
       "fdv": 13775.95011,
       "liq": 9595.0312
+    },
+    {
+      "addr": "0x62671d2ee2839502bcd67373283cf37c22e9b2f3",
+      "sym": "TWO",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T18:32:34Z",
+      "fdv": 0.08290202703,
+      "liq": 0.1463
     },
     {
       "addr": "0x628047c3fc9af0ca69c8a4e79bd86c90ffbb7acc",
@@ -23321,6 +23513,14 @@
       "liq": 0.007872541624
     },
     {
+      "addr": "0x6640c1731d1afde2f9ec6883d7274c983b3e0941",
+      "sym": "CASHCAT",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T22:10:18Z",
+      "fdv": 54248420.73,
+      "liq": 16279579.5489
+    },
+    {
       "addr": "0x66426a41f09d69679afd2c6641f2ed5f34c7a13a",
       "sym": "PONSWHEEL",
       "dex": "pons-v2",
@@ -23335,6 +23535,14 @@
       "born": "2026-10-30T17:44:36Z",
       "fdv": 88006.24672,
       "liq": 0.0
+    },
+    {
+      "addr": "0x664be172f09592fe0800989abda828dedcf1179d",
+      "sym": "AI",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T10:16:12Z",
+      "fdv": 15116180.0702,
+      "liq": 5279435.77
     },
     {
       "addr": "0x6654e085d5e572843192d00aca6fa206139db9fd",
@@ -23615,6 +23823,14 @@
       "born": "2026-11-03T12:43:00Z",
       "fdv": 5931.960587,
       "liq": 6048.5628
+    },
+    {
+      "addr": "0x67a9963bd1814aa4a7cf09f4af1ec3b7733f8eaf",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T17:23:45Z",
+      "fdv": 130148790.924,
+      "liq": 0.0
     },
     {
       "addr": "0x67b33ac6e82775557514c7a7887136bd62976033",
@@ -23933,8 +24149,8 @@
       "sym": "\u054d\u1cbd\u13a0T\u200d",
       "dex": "clanker-robinhood",
       "born": "2026-12-01T00:52:35Z",
-      "fdv": 33714761.78,
-      "liq": 0.04039116948
+      "fdv": 99948054800.0,
+      "liq": 2.0469
     },
     {
       "addr": "0x68ff81dfff6eccefb74706fe1e0a86320cb2eb96",
@@ -26281,6 +26497,14 @@
       "liq": 79381.5669
     },
     {
+      "addr": "0x7421cc9b22e9dfcdd57a87551ab6aa302cf9b8f9",
+      "sym": "CALYPSO",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T00:22:31Z",
+      "fdv": 16.224810418,
+      "liq": 0.5852
+    },
+    {
       "addr": "0x742aa29f1c1b7f704945a35c444585d47bd8b0b9",
       "sym": "TAPE",
       "dex": "uniswap-v2-robinhood",
@@ -26295,6 +26519,14 @@
       "born": "2026-07-10T00:55:13Z",
       "fdv": 4375394.728,
       "liq": 232826.8854
+    },
+    {
+      "addr": "0x74388fcaf6f82db26107b57f37c6e5c1d752cdb6",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T18:59:29Z",
+      "fdv": 125441500.17,
+      "liq": 0.0
     },
     {
       "addr": "0x743acf789e0f5419f550323a2349732a61c15439",
@@ -26625,6 +26857,14 @@
       "liq": 5097.5907
     },
     {
+      "addr": "0x75ed026db0eeb4c5b8ee868216db5533c131be73",
+      "sym": "PAID",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T07:26:05Z",
+      "fdv": 360245.6838,
+      "liq": 28.364
+    },
+    {
       "addr": "0x75ed2f5a18035c031df0424f2829ebd30ae074fe",
       "sym": "GUEAI",
       "dex": "uniswap-pools-trade",
@@ -26639,6 +26879,14 @@
       "born": "2026-09-21T02:11:13Z",
       "fdv": 7016.201554,
       "liq": 12771.162
+    },
+    {
+      "addr": "0x75f5dcc7563d7c588b1530d3eb737d6cbe215bfe",
+      "sym": "\u054d\u1cbd\u13a0T\u200d",
+      "dex": "clanker-robinhood",
+      "born": "2026-12-12T10:49:53Z",
+      "fdv": 0.0003625022687,
+      "liq": 0.0003590406951
     },
     {
       "addr": "0x760a62e52f5d2df8691edafd3a27a3e1c11eb15d",
@@ -26791,6 +27039,14 @@
       "born": "2026-09-02T08:57:13Z",
       "fdv": 38800.67801,
       "liq": 22632.7304
+    },
+    {
+      "addr": "0x7695de12f4145ee2a9bc11f33d6b3f51bdf7c9f7",
+      "sym": "TripleT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T03:12:16Z",
+      "fdv": 160589.807707742,
+      "liq": 27.9253
     },
     {
       "addr": "0x76a26eed85cb05202a877590d4d11b909a438160",
@@ -27295,6 +27551,14 @@
       "born": "2026-11-05T20:05:18Z",
       "fdv": 18481.48456,
       "liq": 18477.7891
+    },
+    {
+      "addr": "0x78b6e7795bfd5c0e9cd6abfdabaaa41e02a178eb",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T00:57:29Z",
+      "fdv": 98580507.334,
+      "liq": 0.0
     },
     {
       "addr": "0x78c10bb03ac12862a5e823bf5d2686019fa4c247",
@@ -27887,6 +28151,14 @@
       "born": "2026-10-23T07:23:46Z",
       "fdv": 349432.3765,
       "liq": 160699.662
+    },
+    {
+      "addr": "0x7ae015fd90d8babced71f7a3f887d4b8da291249",
+      "sym": "ADOCASH",
+      "dex": "uniswap-pools-trade",
+      "born": "2026-08-05T15:15:03Z",
+      "fdv": 2.49136245,
+      "liq": 4.9715
     },
     {
       "addr": "0x7ae225bb62be5cc54b180645437adaf257f5629a",
@@ -28625,6 +28897,14 @@
       "liq": 0.01638786145
     },
     {
+      "addr": "0x7e389c3aa365ca9742aba5c558399e701ce11c45",
+      "sym": "CALYPSO",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T06:28:45Z",
+      "fdv": 0.00990350257,
+      "liq": 0.01412724985
+    },
+    {
       "addr": "0x7e444db63ff3cf48e28f5504ed0535a7e7e2db07",
       "sym": "USD\ud81b\udf0a",
       "dex": "clanker-robinhood",
@@ -28775,6 +29055,14 @@
       "born": "2026-08-19T21:05:04Z",
       "fdv": 264193.364,
       "liq": 46960.7271
+    },
+    {
+      "addr": "0x7eccefcdf7c2946e80f184e52613f0305b4ffcb8",
+      "sym": "VND",
+      "dex": "clanker-robinhood",
+      "born": "2026-12-12T15:44:48Z",
+      "fdv": 3.656334269e-08,
+      "liq": 3.61944785e-08
     },
     {
       "addr": "0x7ed7beb3265ff628f834348beb4c0159f7619c15",
@@ -29415,6 +29703,14 @@
       "born": "2026-10-20T20:35:57Z",
       "fdv": 3543.893088,
       "liq": 3532.4768
+    },
+    {
+      "addr": "0x816d766d71541b39eaa1dba1051ba04f71196125",
+      "sym": "CALYPSO",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T23:23:24Z",
+      "fdv": 0.01134051243,
+      "liq": 0.01007222238
     },
     {
       "addr": "0x8173d4841e574919d0dffc5ba65707a2dacd219c",
@@ -30337,6 +30633,14 @@
       "liq": 22094.7793
     },
     {
+      "addr": "0x858f762f6c2e38b434d24c8e0a0cd72f25c09247",
+      "sym": "ASI",
+      "dex": "uniswap-v3-robinhood",
+      "born": "2026-12-12T01:36:33Z",
+      "fdv": 30171.1504,
+      "liq": 22430.4859
+    },
+    {
       "addr": "0x85968b692c93fd3e4bde0612378aaaa9c8f41cdb",
       "sym": "EQUI",
       "dex": "pons-dot-family",
@@ -30423,6 +30727,14 @@
       "born": "2026-10-26T05:49:20Z",
       "fdv": 0.007362944637,
       "liq": 0.00403541112806151
+    },
+    {
+      "addr": "0x85da07b5912cea9044514bee620870e55fed49ed",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T14:31:11Z",
+      "fdv": 111975385.476,
+      "liq": 0.0
     },
     {
       "addr": "0x85db33d8c36603d8e3b7102798f22ed1924842ab",
@@ -32041,6 +32353,14 @@
       "liq": 1.6085
     },
     {
+      "addr": "0x8c9c66cd44d426a40c53c2482e3075a39d34224f",
+      "sym": "PENGUIN",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T13:52:34Z",
+      "fdv": 447534.9141,
+      "liq": 28.9488
+    },
+    {
       "addr": "0x8ca4ce3546a620bd0f540297fbd41c8552d6defb",
       "sym": "PONS",
       "dex": "uniswap-v4-robinhood",
@@ -32273,6 +32593,14 @@
       "liq": 0.0
     },
     {
+      "addr": "0x8d7e324891cde53fd022a2c948495cfc9856c8d6",
+      "sym": "CASHCAT",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T10:05:07Z",
+      "fdv": 53639820.99,
+      "liq": 0.0
+    },
+    {
       "addr": "0x8d8ef51c9a6c3879d1678c98716799fd902b0c4d",
       "sym": "ELSE",
       "dex": "uniswap-v2-robinhood",
@@ -32287,6 +32615,14 @@
       "born": "2026-09-17T14:15:17Z",
       "fdv": 5481.71427,
       "liq": 5363.5833
+    },
+    {
+      "addr": "0x8d97e72a2e34f043c1d54eb096599f1182001445",
+      "sym": "neet",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T03:15:33Z",
+      "fdv": 568359.241264017,
+      "liq": 35.0894
     },
     {
       "addr": "0x8da73b037011e2d96022c5f032675732ae6ebb07",
@@ -32407,6 +32743,14 @@
       "born": "2026-09-21T13:41:09Z",
       "fdv": 4537.384376,
       "liq": 4560.3079
+    },
+    {
+      "addr": "0x8df63b84512f522ff960546d6e433ab3257290b6",
+      "sym": "TA",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T15:28:37Z",
+      "fdv": 0.02373382362,
+      "liq": 0.01883428644
     },
     {
       "addr": "0x8e03e883e8b7584e0431c2932d15add9a8286999",
@@ -33329,6 +33673,14 @@
       "liq": 6009.6952
     },
     {
+      "addr": "0x91ddae9b40ebfc9ff72ab2d90ac518c8e0b260d1",
+      "sym": "TA",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T00:23:54Z",
+      "fdv": 0.02948129685,
+      "liq": 0.02820049937
+    },
+    {
       "addr": "0x91def181933217830fc96bb55f12ecb240f0da33",
       "sym": "ANORA",
       "dex": "virtuals-robinhood",
@@ -33759,6 +34111,14 @@
       "born": "2026-09-16T16:40:15Z",
       "fdv": 4001.414994,
       "liq": 4036.8857
+    },
+    {
+      "addr": "0x93b7213d6f1925565e313bc9a50cc9f5e151d834",
+      "sym": "CI",
+      "dex": "uniswap-v3-robinhood",
+      "born": "2026-12-12T01:06:57Z",
+      "fdv": 13605.45369,
+      "liq": 3.6552
     },
     {
       "addr": "0x93bd4bb62dc625e46223ea39972e95cb127622cb",
@@ -34921,6 +35281,14 @@
       "liq": 3799.232
     },
     {
+      "addr": "0x981efcdf00f7548fb62a0d92f741689ad6b450b0",
+      "sym": "RLUSD",
+      "dex": "clanker-robinhood",
+      "born": "2026-12-12T17:56:24Z",
+      "fdv": 3.634087843e-08,
+      "liq": 3.597743452797e-08
+    },
+    {
       "addr": "0x982c20f5f5a5327f48597f7d721b4730699d7777",
       "sym": "HODL",
       "dex": "uniswap-v2-robinhood",
@@ -35201,6 +35569,14 @@
       "liq": 77645.4863
     },
     {
+      "addr": "0x995b11ba5277965abfe687be81c62d71dd342df9",
+      "sym": "CLAWDE",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T11:56:42Z",
+      "fdv": 0.01111712612,
+      "liq": 0.01200797312
+    },
+    {
       "addr": "0x995fa33aca07f32762511bd3e16a35d48ffe1e82",
       "sym": "ORBIO",
       "dex": "uniswap-v4-robinhood",
@@ -35437,8 +35813,8 @@
       "sym": "TGRD",
       "dex": "pons-v2",
       "born": "2026-12-01T11:12:45Z",
-      "fdv": 74090.56082,
-      "liq": 19226.3967
+      "fdv": 88067.77388,
+      "liq": 21009.8285
     },
     {
       "addr": "0x9aa78c420b2d58c3c367b1a09ec4cf65263ef8ab",
@@ -35543,6 +35919,14 @@
       "born": "2026-10-18T11:32:08Z",
       "fdv": 24361.98996,
       "liq": 24215.2222
+    },
+    {
+      "addr": "0x9b11944a717c325121c697ec5daf7f940821bd8a",
+      "sym": "IRL",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T12:47:51Z",
+      "fdv": 11.4272947058,
+      "liq": 0.003174783661
     },
     {
       "addr": "0x9b12c71b66a954ef20a60dbd779f752ddc9fc9d9",
@@ -36065,6 +36449,14 @@
       "liq": 6130.0199
     },
     {
+      "addr": "0x9d2b9f819072f77bd93335b08c3da4c3b49c145e",
+      "sym": "CASHCAT",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T20:31:38Z",
+      "fdv": 53267821.21,
+      "liq": 0.0
+    },
+    {
       "addr": "0x9d2cac5d50e6878e79fd5c93ce5129c28045272c",
       "sym": "JIRO",
       "dex": "uniswap-pools-trade",
@@ -36463,6 +36855,14 @@
       "born": "2026-10-16T16:12:16Z",
       "fdv": 4059.695536,
       "liq": 4036.8513
+    },
+    {
+      "addr": "0x9eb0526711af74261c0c6fb93369a7fc299ee510",
+      "sym": "CASHCAT",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T17:39:47Z",
+      "fdv": 55466363.56,
+      "liq": 0.0
     },
     {
       "addr": "0x9eb5bc4e24702a84f190be28d509aacfdf111e18",
@@ -37887,6 +38287,14 @@
       "born": "2026-09-12T07:48:12Z",
       "fdv": 210505.986812649,
       "liq": 170673.7348
+    },
+    {
+      "addr": "0xa4a7091378360eeebaf97b8b8e862ed96619e7a2",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T23:31:11Z",
+      "fdv": 123327839.642,
+      "liq": 0.0
     },
     {
       "addr": "0xa4a8dfb14520e087665550abd37dd8a8dc21ab8d",
@@ -40097,6 +40505,14 @@
       "liq": 91725.2643
     },
     {
+      "addr": "0xadac2f7a78a2d4528d67e3e477061268b05bb210",
+      "sym": "CASHCAT",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T15:37:57Z",
+      "fdv": 52233914.07,
+      "liq": 0.0
+    },
+    {
       "addr": "0xadad064760922eb8e0ef1a21398790ef0f3e2b07",
       "sym": "busy",
       "dex": "clanker-robinhood",
@@ -40791,6 +41207,14 @@
       "born": "2026-10-14T10:43:41Z",
       "fdv": 4338.735148,
       "liq": 4335.6529
+    },
+    {
+      "addr": "0xb0ab2771f9b3b41831ee53cecccd7a4cb17a998e",
+      "sym": "Ani",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T06:33:27Z",
+      "fdv": 10.891764324,
+      "liq": 0.005954979443
     },
     {
       "addr": "0xb0b185033ef819245e5b7a41e66581330c0deab6",
@@ -42225,6 +42649,14 @@
       "liq": 0.01219462994
     },
     {
+      "addr": "0xb73d6d80235bdf98a8da0d9205c4391d9061db5e",
+      "sym": "DCTY",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T16:58:06Z",
+      "fdv": 733301.6729,
+      "liq": 45.7625
+    },
+    {
       "addr": "0xb766028d9fcc2b1f2a2c4c74443f32a9a57be7d4",
       "sym": "WWW",
       "dex": "uniswap-v2-robinhood",
@@ -42607,6 +43039,14 @@
       "born": "2026-09-14T11:58:08Z",
       "fdv": 6363.336104,
       "liq": 8179.5745
+    },
+    {
+      "addr": "0xb8aaf333f2d193ed928136711a9379c082afbf85",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T09:28:10Z",
+      "fdv": 110323070.83,
+      "liq": 0.0
     },
     {
       "addr": "0xb8b8b16c7e62d993dc4b7a871966f52d10cbfee1",
@@ -44009,6 +44449,14 @@
       "liq": 43152.8217
     },
     {
+      "addr": "0xbe711113ef65cc50909320222eb07a6c7948f7b8",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T21:11:06Z",
+      "fdv": 121524986.64,
+      "liq": 0.0
+    },
+    {
       "addr": "0xbe71cd8b74f4b988e36c08c41347ad6c827f986f",
       "sym": "PAIR",
       "dex": "pons-v2-dex",
@@ -44623,6 +45071,14 @@
       "born": "2026-08-20T04:41:57Z",
       "fdv": 158874.1437,
       "liq": 18.8402
+    },
+    {
+      "addr": "0xc0e370beaba43b8a90979f3422d42052d3933ae9",
+      "sym": "TWO",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T03:20:15Z",
+      "fdv": 72264.89113,
+      "liq": 20.4688
     },
     {
       "addr": "0xc0e6a1e1e37129b839ac8ec12a24ceedaf2b13f7",
@@ -45401,6 +45857,14 @@
       "liq": 2444.7701
     },
     {
+      "addr": "0xc3e0116b789ec0cd42c5b2175eb94b090abdae4e",
+      "sym": "OCCUPY",
+      "dex": "uniswap-pools-trade",
+      "born": "2026-08-06T05:18:50Z",
+      "fdv": 2004.928889,
+      "liq": 3933.6104
+    },
+    {
       "addr": "0xc3ec650712d8dacaa29d9b04fbf4836be3ab8f27",
       "sym": "Joe",
       "dex": "uniswap-v2-robinhood",
@@ -45511,6 +45975,14 @@
       "born": "2026-11-19T20:00:05Z",
       "fdv": 619750276.204173,
       "liq": 41724145.5505
+    },
+    {
+      "addr": "0xc46aa5cf9ef3e4163c6f3faf6aa96aa57cb030d6",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T06:46:15Z",
+      "fdv": 108841788.942,
+      "liq": 0.0
     },
     {
       "addr": "0xc46f6a8149d5a400a230d3cdfc7a3a9abf3150fc",
@@ -46143,6 +46615,14 @@
       "born": "2026-10-29T00:41:50Z",
       "fdv": 24282.5594,
       "liq": 23065.9234
+    },
+    {
+      "addr": "0xc6eebe75d1d3d2e00b129c5b9058f89ca5faa043",
+      "sym": "REGGIE",
+      "dex": "uniswap-pools-trade",
+      "born": "2026-08-05T19:19:17Z",
+      "fdv": 4134.420821,
+      "liq": 4261.7281
     },
     {
       "addr": "0xc7030b7c44bc4088ee0eb2bfc74a7a07fef372c0",
@@ -46881,6 +47361,14 @@
       "liq": 50162.1652
     },
     {
+      "addr": "0xca6f20e241c73de4eeb873107b217ce2463c3b1d",
+      "sym": "DUAL",
+      "dex": "uniswap-v3-robinhood",
+      "born": "2026-09-16T19:41:00Z",
+      "fdv": 21958.9302274955,
+      "liq": 18437.4372
+    },
+    {
       "addr": "0xca75082b85bb7bec8325d513f615b16bda260020",
       "sym": "HASH",
       "dex": "ramses-legacy-robinhood",
@@ -47191,6 +47679,14 @@
       "born": "2026-10-19T17:46:36Z",
       "fdv": 89138.47388,
       "liq": 0.0
+    },
+    {
+      "addr": "0xcbc590f7331298d799436c1ede0602fad85d7bdb",
+      "sym": "VND",
+      "dex": "clanker-robinhood",
+      "born": "2026-12-12T07:32:00Z",
+      "fdv": 3.627259977e-08,
+      "liq": 3.587788435e-08
     },
     {
       "addr": "0xcbcc0d9bca4cd1996bcdd7d3f20fd6fc90f15870",
@@ -47975,6 +48471,14 @@
       "born": "2026-11-03T14:45:30Z",
       "fdv": 10206862.97,
       "liq": 10268852.5536
+    },
+    {
+      "addr": "0xcee3e3c925295e6fcc5b5464797bc9afe309e34c",
+      "sym": "Kimchi",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T06:01:28Z",
+      "fdv": 360189.011785195,
+      "liq": 28.5102
     },
     {
       "addr": "0xcee988dee1996f809f7f876e96108b7e85baba2c",
@@ -49209,6 +49713,14 @@
       "liq": 6247.2083
     },
     {
+      "addr": "0xd404ad862bfb3726fd271f4b7dee25abf484bbf4",
+      "sym": "TripleT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T05:16:59Z",
+      "fdv": 138512.068368007,
+      "liq": 39853.5625
+    },
+    {
       "addr": "0xd404e4b03f4810b1e0f96603ec4cc9baf5c1c54a",
       "sym": "STOCKLOOP",
       "dex": "pons-v2",
@@ -50049,6 +50561,14 @@
       "liq": 1767.6798
     },
     {
+      "addr": "0xd78a08453ed3f375ce87ccf313b8c8ac4639540e",
+      "sym": "CASHCAT",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T07:53:53Z",
+      "fdv": 54169782.16,
+      "liq": 0.0
+    },
+    {
       "addr": "0xd794afce5a332133fbcd7bb4fd89bda256e6bdf3",
       "sym": "FalconMargin",
       "dex": "uniswap-v4-robinhood",
@@ -50437,8 +50957,8 @@
       "sym": "LOCKOUT",
       "dex": "pons-v2",
       "born": "2026-11-27T14:49:34Z",
-      "fdv": 29031.13944,
-      "liq": 12034.1396
+      "fdv": 43656.90338,
+      "liq": 14792.4672
     },
     {
       "addr": "0xd9b7ccbcdd4ae58941f42f98d1a168ecdfcd535e",
@@ -50527,6 +51047,14 @@
       "born": "2026-07-27T19:18:11Z",
       "fdv": 22686.36573,
       "liq": 10237.5266
+    },
+    {
+      "addr": "0xda41b9549e8908b68d257071069dfadad25255ed",
+      "sym": "ANT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T16:45:02Z",
+      "fdv": 0.04231153054,
+      "liq": 0.01033158484
     },
     {
       "addr": "0xda4a075417d613ec018c8959fea6ab5ac5d5b78c",
@@ -51577,6 +52105,14 @@
       "liq": 12.5883
     },
     {
+      "addr": "0xdea2e41c2f44c0801f82776964c35af49e0217f7",
+      "sym": "POOLBOY",
+      "dex": "uniswap-pools-trade",
+      "born": "2026-08-05T23:50:59Z",
+      "fdv": 8973.885369,
+      "liq": 13837.6759
+    },
+    {
       "addr": "0xdeb6265cee49cc277a938452dedab2b8774210d1",
       "sym": "wRATR",
       "dex": "topaz-robinhood",
@@ -51689,6 +52225,14 @@
       "liq": 1.6989
     },
     {
+      "addr": "0xdeedacccac827f0966a7d30542d01ccad666bbb2",
+      "sym": "CASHCAT",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T05:58:03Z",
+      "fdv": 52729775.9,
+      "liq": 0.0
+    },
+    {
       "addr": "0xdef0522688335bfce5e2db78113e675a205125a7",
       "sym": "NOXA",
       "dex": "pons-dot-family",
@@ -51735,6 +52279,14 @@
       "born": "2026-08-23T16:16:59Z",
       "fdv": 4385.05136,
       "liq": 4417.6011
+    },
+    {
+      "addr": "0xdf26198d21b57bd999023783055788c39302852a",
+      "sym": "CLAWDE",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T11:20:32Z",
+      "fdv": 0.01175136962,
+      "liq": 0.006184461612
     },
     {
       "addr": "0xdf995a345070c6daebce89df62ca07b28f366b57",
@@ -52185,6 +52737,14 @@
       "liq": 5866.3998
     },
     {
+      "addr": "0xe1d51afbdc9e50dccb6d2e13e9eb332c0099cc66",
+      "sym": "AI",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T05:35:18Z",
+      "fdv": 15169330.676,
+      "liq": 0.0
+    },
+    {
       "addr": "0xe20b9151d2d2521e2fe1aa1ef043698da22df513",
       "sym": "BULW",
       "dex": "uniswap-v4-robinhood",
@@ -52261,8 +52821,8 @@
       "sym": "can",
       "dex": "pons-v2-dex",
       "born": "2026-12-11T17:38:24Z",
-      "fdv": 1952.055156,
-      "liq": 3110.6364
+      "fdv": 3220.802377,
+      "liq": 3970.0482
     },
     {
       "addr": "0xe2815f4720f672b44745f518c68577091630eef0",
@@ -52725,8 +53285,8 @@
       "sym": "\u054d\u1cbd\u13a0T\u200d",
       "dex": "clanker-robinhood",
       "born": "2026-12-01T09:38:13Z",
-      "fdv": 12298406.58,
-      "liq": 0.04396517324
+      "fdv": 99930796140.0,
+      "liq": 0.2003990032
     },
     {
       "addr": "0xe461639de74b2818d4bc451fd08549c7c31a1de4",
@@ -52831,6 +53391,14 @@
       "born": "2026-10-01T15:23:39Z",
       "fdv": 2765.663555,
       "liq": 2842.6999
+    },
+    {
+      "addr": "0xe4c0a845e7c595929f81c4f5ed9876938de63b78",
+      "sym": "U\u200cS\u200cD\u200cT",
+      "dex": "clanker-robinhood",
+      "born": "2026-12-12T17:08:14Z",
+      "fdv": 3.636719674e-08,
+      "liq": 3.600348964e-08
     },
     {
       "addr": "0xe4c3020e6d84c54908c5f383d3831100101d1802",
@@ -53430,7 +53998,7 @@
       "dex": "clanker-robinhood",
       "born": "2026-11-25T14:01:04Z",
       "fdv": 64633409.23,
-      "liq": 0.573
+      "liq": 0.731
     },
     {
       "addr": "0xe7b83bc424a478ecd2fbc8c03601510ff5b23917",
@@ -53823,6 +54391,14 @@
       "born": "2026-09-26T05:49:40Z",
       "fdv": 413335.7636,
       "liq": 22.3696
+    },
+    {
+      "addr": "0xe9a11b81fc82bc86afda4964001d864e510dd089",
+      "sym": "TripleT",
+      "dex": "uniswap-v2-robinhood",
+      "born": "2026-12-12T10:58:53Z",
+      "fdv": 374950.5734,
+      "liq": 57.8976
     },
     {
       "addr": "0xe9a731fa5ec813eb7b252cfffdbfb49704852247",
@@ -54462,6 +55038,14 @@
       "dex": "pons-v2-dex",
       "born": "2026-11-05T18:42:01Z",
       "fdv": 5461.457029,
+      "liq": 0.0
+    },
+    {
+      "addr": "0xecb043cb522c0a3199fc935e8c9bc79002fd2699",
+      "sym": "CASHCAT",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T13:51:16Z",
+      "fdv": 53395399.76,
       "liq": 0.0
     },
     {
@@ -56057,6 +56641,14 @@
       "liq": 79301.7034
     },
     {
+      "addr": "0xf3bb54a9047ae7a889de92e58dc484d982befacd",
+      "sym": "CALYPSO",
+      "dex": "uniswap-v3-robinhood",
+      "born": "2026-12-11T21:02:38Z",
+      "fdv": 63233.99569,
+      "liq": 5.2634
+    },
+    {
       "addr": "0xf3bd9307463f8d26dbed22968b4da18935d9c095",
       "sym": "Mootun",
       "dex": "pons-v2",
@@ -57181,8 +57773,8 @@
       "sym": "USD1",
       "dex": "clanker-robinhood",
       "born": "2026-11-05T02:53:51Z",
-      "fdv": 37287970.03,
-      "liq": 3739632.2264
+      "fdv": 1804414885.0,
+      "liq": 190270517.9659
     },
     {
       "addr": "0xf930a42dd5b79270141fec09a04da2a43425eba3",
@@ -57585,6 +58177,14 @@
       "liq": 0.0
     },
     {
+      "addr": "0xfaedd374e212795f66b6a7c700d7b8fd02df1403",
+      "sym": "PONS",
+      "dex": "uniswap-v4-robinhood",
+      "born": "2026-12-12T12:30:05Z",
+      "fdv": 113984516.186,
+      "liq": 0.0
+    },
+    {
       "addr": "0xfaefa53ad104a577ed350d3c7bb3d3d01692a56c",
       "sym": "AI",
       "dex": "uniswap-v4-robinhood",
@@ -57623,6 +58223,14 @@
       "born": "2026-11-06T02:43:34Z",
       "fdv": 5645.465007,
       "liq": 5698.1133
+    },
+    {
+      "addr": "0xfb1acd2eab4f7a0918f0b588418f7f9e1708600d",
+      "sym": "HOODWHALE",
+      "dex": "pancakeswap-v2-robinhood",
+      "born": "2026-12-12T13:07:45Z",
+      "fdv": 655.2890758,
+      "liq": 0.01081051256
     },
     {
       "addr": "0xfb1bcb6817f7b8fa86896d3253b16aeb7bd6a5a8",
@@ -57743,6 +58351,14 @@
       "born": "2026-10-14T12:48:46Z",
       "fdv": 5167.770173,
       "liq": 5134.9462
+    },
+    {
+      "addr": "0xfbb8b8476e385a542473fd46b1c16f7bc79d39f2",
+      "sym": "\ud801\udcce\u034f\u034fSDT",
+      "dex": "clanker-robinhood",
+      "born": "2026-12-12T11:27:53Z",
+      "fdv": 3.634063014e-08,
+      "liq": 3.598136737e-08
     },
     {
       "addr": "0xfbbd553fd8f0ffff2f19deb6dc275c6d96666666",
@@ -58642,55 +59258,55 @@
     }
   ],
   "swept": {
-    "uniswap-v2-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "uniswap-v3-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "uniswap-v4-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "pancakeswap-v3-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "pancakeswap-v2-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "bankr-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "virtuals-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "robinswap": "2026-12-12T02:28:58.768841+00:00",
-    "hoodit": "2026-12-12T02:28:58.768841+00:00",
-    "pons-dot-family": "2026-12-12T02:28:58.768841+00:00",
-    "clanker-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "easya-kickstart-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "swaphood-finance-v2": "2026-12-12T02:28:58.768841+00:00",
-    "swaphood-finance-v3": "2026-12-12T02:28:58.768841+00:00",
-    "mint-club-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "sushiswap-v2-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "sushiswap-v3-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "curve-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "up-v3": "2026-12-12T02:28:58.768841+00:00",
-    "sectorone-v2-2-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "sectorone-v2-0-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "parityswap": "2026-12-12T02:28:58.768841+00:00",
-    "pons-v2": "2026-12-12T02:28:58.768841+00:00",
-    "pons-v2-dex": "2026-12-12T02:28:58.768841+00:00",
-    "ekubo-v3-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "uniswap-pools-trade": "2026-12-12T02:28:58.768841+00:00",
-    "ramses-v3-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "ramses-dlmm-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "ramses-legacy-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "giga-v3": "2026-12-12T02:28:58.768841+00:00",
-    "giga-v2": "2026-12-12T02:28:58.768841+00:00",
-    "alandale": "2026-12-12T02:28:58.768841+00:00",
-    "alandale-cl": "2026-12-12T02:28:58.768841+00:00",
-    "orvex-v2": "2026-12-12T02:28:58.768841+00:00",
-    "orvex-v4": "2026-12-12T02:28:58.768841+00:00",
-    "synthra-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "rubicon-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "rubicon-clmm-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "o1-launchpad-robinhood": "2026-12-12T02:28:58.768841+00:00",
+    "uniswap-v2-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "uniswap-v3-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "uniswap-v4-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "pancakeswap-v3-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "pancakeswap-v2-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "bankr-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "virtuals-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "robinswap": "2026-12-13T01:13:50.648100+00:00",
+    "hoodit": "2026-12-13T01:13:50.648100+00:00",
+    "pons-dot-family": "2026-12-13T01:13:50.648100+00:00",
+    "clanker-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "easya-kickstart-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "swaphood-finance-v2": "2026-12-13T01:13:50.648100+00:00",
+    "swaphood-finance-v3": "2026-12-13T01:13:50.648100+00:00",
+    "mint-club-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "sushiswap-v2-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "sushiswap-v3-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "curve-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "up-v3": "2026-12-13T01:13:50.648100+00:00",
+    "sectorone-v2-2-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "sectorone-v2-0-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "parityswap": "2026-12-13T01:13:50.648100+00:00",
+    "pons-v2": "2026-12-13T01:13:50.648100+00:00",
+    "pons-v2-dex": "2026-12-13T01:13:50.648100+00:00",
+    "ekubo-v3-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "uniswap-pools-trade": "2026-12-13T01:13:50.648100+00:00",
+    "ramses-v3-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "ramses-dlmm-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "ramses-legacy-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "giga-v3": "2026-12-13T01:13:50.648100+00:00",
+    "giga-v2": "2026-12-13T01:13:50.648100+00:00",
+    "alandale": "2026-12-13T01:13:50.648100+00:00",
+    "alandale-cl": "2026-12-13T01:13:50.648100+00:00",
+    "orvex-v2": "2026-12-13T01:13:50.648100+00:00",
+    "orvex-v4": "2026-12-13T01:13:50.648100+00:00",
+    "synthra-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "rubicon-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "rubicon-clmm-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "o1-launchpad-robinhood": "2026-12-13T01:13:50.648100+00:00",
     "brownfi": "2026-09-09T14:03:28.035757+00:00",
-    "brownfi-v3-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "abyss": "2026-12-12T02:28:58.768841+00:00",
-    "pancakeswap-infinity-clmm-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "zia-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "clank-trade": "2026-12-12T02:28:58.768841+00:00",
-    "frontier-fun": "2026-12-12T02:28:58.768841+00:00",
-    "goo-exchange": "2026-12-12T02:28:58.768841+00:00",
-    "topaz-robinhood": "2026-12-12T02:28:58.768841+00:00",
-    "long-xyz": "2026-12-12T02:28:58.768841+00:00",
+    "brownfi-v3-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "abyss": "2026-12-13T01:13:50.648100+00:00",
+    "pancakeswap-infinity-clmm-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "zia-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "clank-trade": "2026-12-13T01:13:50.648100+00:00",
+    "frontier-fun": "2026-12-13T01:13:50.648100+00:00",
+    "goo-exchange": "2026-12-13T01:13:50.648100+00:00",
+    "topaz-robinhood": "2026-12-13T01:13:50.648100+00:00",
+    "long-xyz": "2026-12-13T01:13:50.648100+00:00",
     "aero-robinhood": "2026-10-21T14:35:28.583941+00:00",
     "aero-slipstream-robinhood": "2026-12-12T02:28:58.768841+00:00",
     "bush": "2026-12-12T02:28:58.768841+00:00",
