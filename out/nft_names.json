@@ -5704,5 +5704,76 @@
 "symbol": "NGT",
 "max": 10000,
 "minted": 200
+},
+"0x5340f0b1983c3a1f210bc7816ab8196bf9903d8b": {
+"name": "Sassy Oracles",
+"symbol": "SASSY",
+"max": 5555,
+"minted": 5555
+},
+"0x18ebf9ea599b464844966523bd4d2854bb5a912c": {
+"name": "NORMOTRONS",
+"symbol": "NORMOTRON",
+"max": 4241,
+"minted": 4241
+},
+"0xa78fabc5b6e552c0909960ea1d09fa3f48e040cf": {
+"name": "YORAKU",
+"symbol": "YORAKU",
+"max": 3333,
+"minted": 3234
+},
+"0x577052f0ac5ec7ac8522614290c8c97119474cb2": {
+"name": "Bullish Bears",
+"symbol": "BullishBears",
+"max": 1666,
+"minted": 1402
+},
+"0x2c36d101a9c42b0c37f6ca7ec9f560e5d069c66e": {
+"name": "Radical Trash Pandas",
+"symbol": "RTP",
+"max": 4444,
+"minted": 3362
+},
+"0xd1e2abe86f2a0946bdff75ddd06188c33db96382": {
+"name": "BotsInTheHood",
+"symbol": "BtH",
+"max": 2000,
+"minted": 835
+},
+"0x2515ae7194e074c046b45ff30b7b21adfe45df32": {
+"name": "COME BACK ZUKI",
+"symbol": "CBZ",
+"max": 1111,
+"minted": 686
+},
+"0x5b9b140cbe35a2314880ae2a5800c42744407721": {
+"name": "",
+"symbol": "",
+"max": null
+},
+"0x87616577a8f8c9cc35af044204d13a84f95aa21d": {
+"name": "Quirky Critters",
+"symbol": " Critters",
+"max": 2222,
+"minted": 665
+},
+"0x528091ea3dac3d6d8f2e868beb871c0bf00f879f": {
+"name": "Epop Girls",
+"symbol": "EPG",
+"max": 2500,
+"minted": 2500
+},
+"0x84b7bb4be950fae4fcca438801d2d160add0d6b2": {
+"name": "REWIND TAPE",
+"symbol": "REWIND TAPE",
+"max": 1500,
+"minted": 270
+},
+"0x3dec9cf8cb14fe3cea6bf7b94599f51c177a5d2b": {
+"name": "Peel Cats",
+"symbol": "PCAT",
+"max": 2222,
+"minted": 246
 }
 }
