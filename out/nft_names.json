@@ -5775,5 +5775,77 @@
 "symbol": "PCAT",
 "max": 2222,
 "minted": 246
+},
+"0x65e023e76c8df18b5d444b65aee5aec29b8e5957": {
+"name": "PyiHtaungSu AungZaBu City",
+"symbol": "AungZaBu",
+"max": 6969,
+"minted": 6969
+},
+"0x64fd8098a76489721cd60622605925ac6ad677a9": {
+"name": "PEPE404",
+"symbol": "P404",
+"max": 4040,
+"minted": 1368
+},
+"0xa71caa11822e61920999e86686a3254b45bad64b": {
+"name": "Gothic Doll Punk",
+"symbol": "GDP",
+"max": 10000,
+"minted": 3438
+},
+"0xafc632caf690e0f1bd0a9af5fb2888990c33f855": {
+"name": "OLDGEM ZUKI",
+"symbol": "OG",
+"max": 1111,
+"minted": 514
+},
+"0x79d52c2c9582ba4fa8799fbc9d81e3d867c67867": {
+"name": "Cats EVM",
+"symbol": "CEVM",
+"max": 1111,
+"minted": 393
+},
+"0x68116721e0a1d1dbff6f976c3c3e5aaf41824d32": {
+"name": "Nekohood",
+"symbol": "nek",
+"max": 1500,
+"minted": 343
+},
+"0x41ff4048042dc82b757677908271915a28b5d63a": {
+"name": "Arakuni season",
+"symbol": "AS",
+"max": 1111,
+"minted": 333
+},
+"0x4608576a51b6f617dac53cf85c10ec4ad50e1ffb": {
+"name": "NekoHood",
+"symbol": "NEKO",
+"max": 350,
+"minted": 332
+},
+"0x08c337eeb0e95e9822f8be3f1482fed0cd8bd3c3": {
+"name": "Arakuni Interns",
+"symbol": "ARAKUNI",
+"max": 2222,
+"minted": 814
+},
+"0x56a9ff1ee6511704ee02f745bc0d3be1130a6711": {
+"name": "RIKATCHU ASCEND ",
+"symbol": "RA",
+"max": 2222,
+"minted": 593
+},
+"0x8ff033dfcc0224ef135fa7dbb2bca5087c79d724": {
+"name": "Overload Genesis",
+"symbol": "ovs",
+"max": 3900,
+"minted": 348
+},
+"0xb3137824fb3616607eaa1110ca82a2c1efc5a8e3": {
+"name": "Based BOB RH",
+"symbol": "9",
+"max": 5555,
+"minted": 413
 }
 }
