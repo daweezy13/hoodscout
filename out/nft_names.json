@@ -5847,5 +5847,77 @@
 "symbol": "9",
 "max": 5555,
 "minted": 413
+},
+"0x6dc3b697459309434d20a4caa9e7362c30e78ae8": {
+"name": "Barbarian Guys",
+"symbol": "Rh",
+"max": 3333,
+"minted": 447
+},
+"0x63af66b9aea7adb24c11b7625d4e21562ea46a57": {
+"name": "Chill Pills",
+"symbol": "CP",
+"max": 2222,
+"minted": 448
+},
+"0xe38606ef4a3bae6dc871494c238107edd0d034fe": {
+"name": "PrimalsRH",
+"symbol": "PH",
+"max": 6000,
+"minted": 448
+},
+"0x7991c009b7abe8c9eed3a692638175732c2b487e": {
+"name": "Barbarian Guys",
+"symbol": "BG",
+"max": 3333,
+"minted": 447
+},
+"0x6cb2e7d4148c6b611a0234e0a84bde15c54b99a1": {
+"name": " AI SLOP",
+"symbol": "slp",
+"max": 3633,
+"minted": 109
+},
+"0x19a11fa039a031c21bb5653fa39f9086a8682dd8": {
+"name": "CORRUPTED PUNKS",
+"symbol": "corr",
+"max": 1420,
+"minted": 58
+},
+"0x39e8143e690f3f06b340a51126298789a0e88483": {
+"name": "drop7",
+"symbol": "drop7",
+"max": 9677,
+"minted": 200
+},
+"0x4076d7f612dea6a7ebc04dcacdff65e8b8c0ff0f": {
+"name": "drop1",
+"symbol": "drop1",
+"max": 9566,
+"minted": 135
+},
+"0x1f6921a2747eed1b6270a2ecd47e20d91aefde4f": {
+"name": "drop2",
+"symbol": "drop2",
+"max": 9766,
+"minted": 256
+},
+"0x732ca853a22e9b5afd5e7da65611fbf1a3ebc70c": {
+"name": "BLACK SQUARE",
+"symbol": "BLACK SQUARE",
+"max": 111111111,
+"minted": 4359
+},
+"0xd664e7abc81098037ee587272537e6dd7bf320e6": {
+"name": "Kong Society",
+"symbol": "KSC",
+"max": 5555,
+"minted": 1256
+},
+"0x93359f9a9b562d3c25873d11a189c85e7681c2a1": {
+"name": "ZeruAI",
+"symbol": "zeru",
+"max": 2222,
+"minted": 924
 }
 }
