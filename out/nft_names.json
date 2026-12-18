@@ -5912,12 +5912,72 @@
 "name": "Kong Society",
 "symbol": "KSC",
 "max": 5555,
-"minted": 1256
+"minted": 1743
 },
 "0x93359f9a9b562d3c25873d11a189c85e7681c2a1": {
 "name": "ZeruAI",
 "symbol": "zeru",
 "max": 2222,
 "minted": 924
+},
+"0xeb96c70defd555d87b81fe437fd44edda0229e4b": {
+"name": "PunkHood",
+"symbol": "PUNK",
+"max": 10000,
+"minted": 3456
+},
+"0x5f91bb3de7d74f5afe657d3e7754c7d60612504c": {
+"name": "MemePit",
+"symbol": "mem",
+"max": 1111,
+"minted": 467
+},
+"0xbe3fb2778530859cf9e55cc5df9201626ff197ad": {
+"name": "Retro Hood Shiba",
+"symbol": "RETROSHIBA",
+"max": 777,
+"minted": 529
+},
+"0xbb6f3eb54c3daf31b3a28bc214e21b3e49a40588": {
+"name": "HOODCROWAVE",
+"symbol": "HCWAVE",
+"max": 1111,
+"minted": 579
+},
+"0x8a25902317af267779854869b44c4a90842a3970": {
+"name": "Verdant Frogs",
+"symbol": "VFRG",
+"max": 1000,
+"minted": 347
+},
+"0x79f231bace7e615134435eca7dc63c6ffbbb9092": {
+"name": "Sane Lads",
+"symbol": "SLADS",
+"max": 1111,
+"minted": 915
+},
+"0xdb28e82d3419d9ecec842b4dd734e9bcdd77eb93": {
+"name": "KLAYO NFT",
+"symbol": "KN",
+"max": 999,
+"minted": 535
+},
+"0x7144e42e7251a9706e7e4f3943fbc835c428659d": {
+"name": "Traditional Reindeer by Knit L",
+"symbol": "TRbKL",
+"max": 2500,
+"minted": 528
+},
+"0x1298f317b0fe8324bf95ddb00116eb2ab17423e5": {
+"name": "HOODOTS",
+"symbol": "HTS",
+"max": 4444,
+"minted": 528
+},
+"0x43594328db06c312b9d3a1aa54662e4674f7d054": {
+"name": "THE UNBOUND",
+"symbol": "TUD",
+"max": 2222,
+"minted": 528
 }
 }
