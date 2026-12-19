@@ -1951,7 +1951,7 @@
 "name": "Uniswap V3 Positions NFT-V1",
 "symbol": "UNI-V3-POS",
 "max": null,
-"minted": 995193
+"minted": 1003094
 },
 "0x29f9fb2af2bba71e9aa6016967df4e79b70092f9": {
 "name": "Pixel Characters (PC)",
@@ -5979,5 +5979,65 @@
 "symbol": "TUD",
 "max": 2222,
 "minted": 528
+},
+"0xdd881a4447f95d71b7b32bfd762f428531aaef35": {
+"name": "Chill Pills",
+"symbol": "CHILL",
+"max": 4444,
+"minted": 2222
+},
+"0x92ff194f1151796dcf996886d443679218620f45": {
+"name": "CYBERPUGS",
+"symbol": "CRS",
+"max": 1000,
+"minted": 812
+},
+"0x98ed393b5061dd82b8b77705967efc5481d6280f": {
+"name": "BLOKKI",
+"symbol": "BLOKKI",
+"max": 2222,
+"minted": 833
+},
+"0x8f695dce4190fe6150715e5f55df0b6aefdf81e3": {
+"name": "Pork Rebels",
+"symbol": "PRS",
+"max": 2222,
+"minted": 1247
+},
+"0xe2d1aa9ed1219ae8a97d486bfca6c6649ac0f567": {
+"name": "Rogue Syndicate",
+"symbol": "RS",
+"max": 9928,
+"minted": 1290
+},
+"0x7fda1911d6ce9f424844cc188f081cf4b6018aae": {
+"name": "Saru Series",
+"symbol": "SARU",
+"max": 669,
+"minted": 524
+},
+"0xa01bab3cf0ffd158aad9c7360ebba34b6b052bf9": {
+"name": "Bad Teeth Club",
+"symbol": "BTC",
+"max": 2222,
+"minted": 527
+},
+"0xe83fad9d157f1ad70e640b1f6b3a1a0efd204c45": {
+"name": "BLOKKI NFT",
+"symbol": "BN",
+"max": 2222,
+"minted": 521
+},
+"0xb1eb5f7f6fb09234f6ce21a2e1ecc345f881e98f": {
+"name": "Rogue Syndicate",
+"symbol": "RS",
+"max": 9928,
+"minted": 521
+},
+"0x4857db576ee0e45f10525ec59527bfd10beec60b": {
+"name": "Slipstream V3 Deposit",
+"symbol": "AERO-CL",
+"max": null,
+"minted": 96226
 }
 }
