@@ -6039,5 +6039,77 @@
 "symbol": "AERO-CL",
 "max": null,
 "minted": 96226
+},
+"0xd61bfaf1a645aaa4ba8c0923f799ff5eace52f91": {
+"name": "Sidekick Cards: Hood Edition",
+"symbol": "SIDEKICK",
+"max": 999,
+"minted": 999
+},
+"0xb9236556894995cb0948fea025115950fb43ec55": {
+"name": "Ribbit Miners",
+"symbol": "RMS",
+"max": 5555,
+"minted": 4451
+},
+"0xdcd738652ceb5347cf619582e3fc0696d84c6907": {
+"name": "BLEB",
+"symbol": "BLEB",
+"max": null,
+"minted": 2599
+},
+"0x993022c7afeb2cdb059ecdfe6485f7825f580d69": {
+"name": "YO SKULLS",
+"symbol": "YO",
+"max": 1100,
+"minted": 726
+},
+"0x1852c5cd6537fc2a739cf73305e7958f890669b1": {
+"name": "SHREMPS",
+"symbol": "SHR",
+"max": 1111,
+"minted": 437
+},
+"0xff9c8cac5eea94f846367dd8b3e8a3e97b0dfa7c": {
+"name": "BLOKKI: The Second Build",
+"symbol": "BLOKKI2",
+"max": 1378,
+"minted": 334
+},
+"0x6371bf1eeb18cc841b731aa17bdd9e78614f0d45": {
+"name": "Boltz TGC",
+"symbol": "bol",
+"max": 1111,
+"minted": 277
+},
+"0x43f9e6d16a2cf24b2b0bcc426c090b1c47dd9a6b": {
+"name": "Memepit Genesis Anon",
+"symbol": "MGA",
+"max": 1111,
+"minted": 527
+},
+"0x1aa27071dde5ecaaed83e29ab5413908bedbf17a": {
+"name": "MeatmarkRH ",
+"symbol": "MR",
+"max": 3333,
+"minted": 527
+},
+"0x3aba81798017218aab21a3b1c948ffd64e4097b5": {
+"name": "RedClausRH",
+"symbol": "RCH",
+"max": 1000,
+"minted": 527
+},
+"0x90af7de5d646f403ccfb5d865c7f86e0261cdaf3": {
+"name": "Other Kingdom",
+"symbol": "otom",
+"max": 4444,
+"minted": 255
+},
+"0xeeb316b53a28786460afebbf5a38b9bc3442bb6d": {
+"name": "TES",
+"symbol": "4663",
+"max": 1000,
+"minted": 126
 }
 }
