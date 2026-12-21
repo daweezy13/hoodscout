@@ -1951,7 +1951,7 @@
 "name": "Uniswap V3 Positions NFT-V1",
 "symbol": "UNI-V3-POS",
 "max": null,
-"minted": 1003094
+"minted": 1005101
 },
 "0x29f9fb2af2bba71e9aa6016967df4e79b70092f9": {
 "name": "Pixel Characters (PC)",
@@ -6111,5 +6111,65 @@
 "symbol": "4663",
 "max": 1000,
 "minted": 126
+},
+"0xcea4759c3673e66d4eb6a93f27bda39925cce878": {
+"name": "Timebound",
+"symbol": "TIMEBOUND",
+"max": 10000,
+"minted": 10000
+},
+"0x8be510b8f268b076f20294a245b5bb4fef13e4e8": {
+"name": "DARK ELVES",
+"symbol": "DELF",
+"max": 667,
+"minted": 637
+},
+"0x000ccfacf5bd1cd502828f84b8adb4e566c40b0c": {
+"name": "Chippies",
+"symbol": "CHIP",
+"max": 999,
+"minted": 999
+},
+"0x8c16dbcdb23f31c120d6550073759d745b2d30a0": {
+"name": "Dapper Chimps",
+"symbol": "DC",
+"max": 1111,
+"minted": 346
+},
+"0x2a6c35f481086338ea8ede22376345a2cef2bcaa": {
+"name": "Thug Punks",
+"symbol": "tp",
+"max": 999,
+"minted": 182
+},
+"0x3232b1b67f389f71f82b6ea09d003b040b500c1d": {
+"name": "The Rotten Dolls",
+"symbol": "T",
+"max": 3333,
+"minted": 540
+},
+"0x64075ec974ff9f4570d64d0409799415076738a4": {
+"name": "Bad Teeth Club",
+"symbol": "B",
+"max": 2222,
+"minted": 536
+},
+"0xf1172e5f9f52d08cd37da528b03d20fc3616558f": {
+"name": "Alienated",
+"symbol": "A",
+"max": 1515,
+"minted": 531
+},
+"0x28ba571d714591345031d8bae44b7de20456606c": {
+"name": "Vibe Coders: Genesis",
+"symbol": "VCG",
+"max": 1300,
+"minted": 1300
+},
+"0xfd87c70df515548a8339052f90f2d3a73346a72a": {
+"name": "Drowzy Apes Story",
+"symbol": "DAS",
+"max": 1111,
+"minted": 445
 }
 }
