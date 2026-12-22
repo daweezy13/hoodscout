@@ -6171,5 +6171,76 @@
 "symbol": "DAS",
 "max": 1111,
 "minted": 445
+},
+"0x50d44ee827c9e2a35cc46960915626743f0486d8": {
+"name": "Starlight Angels",
+"symbol": "SAS",
+"max": 2525,
+"minted": 951
+},
+"0xf3954370433aaca32131c9369b8826ae4336c82a": {
+"name": "MALS",
+"symbol": "MALS",
+"max": 3210
+},
+"0xcc79c8304e610d80483854aa06877e0392dbddbf": {
+"name": "Nutcracker Guards",
+"symbol": "NGS",
+"max": 10000,
+"minted": 1085
+},
+"0xeebf986f3bdabe8a2793c1fe4d8ff842d0fa8148": {
+"name": "Markzero RH",
+"symbol": "MkR",
+"max": 6666,
+"minted": 447
+},
+"0x96b59e92f22e711175621272369b9aa3973399cf": {
+"name": "FunGuys",
+"symbol": "FG",
+"max": 2222,
+"minted": 447
+},
+"0xa47a1a2910c6703017bf16b4ae76fac98e011e47": {
+"name": "GRUBZ by BlowFlyHQ",
+"symbol": "GbB",
+"max": 3333,
+"minted": 447
+},
+"0x18bc7d0bd9b1ee63b9a838ac70ac355dbc9f072b": {
+"name": "Pixel Soul Society",
+"symbol": "PISO",
+"max": 10000,
+"minted": 236
+},
+"0x5cc60e485436591214603c0b3ec14ca3f9633baf": {
+"name": "Boskorh",
+"symbol": "rh4663",
+"max": 3010,
+"minted": 246
+},
+"0xbfdf1d5059f7096b3dce0495931a4c8aa434236f": {
+"name": "PrimalsRH",
+"symbol": "rh4663",
+"max": 6666,
+"minted": 321
+},
+"0x82426c60adb0f2b998699ec401208d6498ec786d": {
+"name": "GaryGhostsV2",
+"symbol": "rh4663",
+"max": 750,
+"minted": 320
+},
+"0xdc46afcb84b586b99615d3ac0ec8c419ab232b0f": {
+"name": "FunGuysNFTs",
+"symbol": "rh4663",
+"max": 2222,
+"minted": 285
+},
+"0x020eb8f2a4ec319d6087d6ea8e1c2e2ec3942b37": {
+"name": "ChristmasChaos",
+"symbol": "rh4663",
+"max": 500,
+"minted": 313
 }
 }
