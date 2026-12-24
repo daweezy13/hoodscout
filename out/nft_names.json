@@ -6242,5 +6242,38 @@
 "symbol": "rh4663",
 "max": 500,
 "minted": 313
+},
+"0xf9342b557749541c94b6323dfdb9af3815f9f43a": {
+"name": "INKIES",
+"symbol": "rh4663",
+"max": 2222,
+"minted": 232
+},
+"0x05750d56250094d6e0187746fa636da43dd3c755": {
+"name": "The Unbound NFTS",
+"symbol": "rh4663",
+"max": 1111,
+"minted": 213
+},
+"0xd05c47b4c5643203354aadbc8fd20d5ec926b57b": {
+"name": "Bloopers",
+"symbol": "Bloopers",
+"max": 2500,
+"minted": 190
+},
+"0xb669df5ab27db31c20696743e9c78951c863c1ca": {
+"name": "Gifted Stock Normal",
+"symbol": "GSNORMAL",
+"max": null
+},
+"0x9e0c3611eff93ab12346a6c9c35d3bcea69c58e6": {
+"name": "Gifted Stock Premium",
+"symbol": "GSPREMIUM",
+"max": null
+},
+"0xc4fe67c878cfc753fabb462f316452c9d2729710": {
+"name": "ChainGreets NFT",
+"symbol": "CGNFT",
+"max": null
 }
 }
