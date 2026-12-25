@@ -6275,5 +6275,11 @@
 "name": "ChainGreets NFT",
 "symbol": "CGNFT",
 "max": null
+},
+"0x0882245560a15fcb41e254294223604409231c28": {
+"name": "drop-nft-collection1245245",
+"symbol": "drop-nft-col",
+"max": 5555,
+"minted": 513
 }
 }
