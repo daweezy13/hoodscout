@@ -5792,7 +5792,7 @@
 "name": "Gothic Doll Punk",
 "symbol": "GDP",
 "max": 10000,
-"minted": 3438
+"minted": 5413
 },
 "0xafc632caf690e0f1bd0a9af5fb2888990c33f855": {
 "name": "OLDGEM ZUKI",
@@ -6281,5 +6281,71 @@
 "symbol": "drop-nft-col",
 "max": 5555,
 "minted": 513
+},
+"0x6148dd2ce556eb417f327d0471fe9f4f777da5d7": {
+"name": "Justwif ",
+"symbol": "JtW",
+"max": 5555,
+"minted": 447
+},
+"0x4bdd27fa81d23d683c347fae4a5f64bea9f0c94e": {
+"name": "Primordia",
+"symbol": "rh4663",
+"max": 449,
+"minted": 449
+},
+"0x58bd8550aa00a87f6615bf344ef21166c360ede6": {
+"name": "Bored X Frends",
+"symbol": "rh4663",
+"max": 333,
+"minted": 333
+},
+"0x4720b4c0bc6b8605747b983b26683985729aa4ce": {
+"name": "itia",
+"symbol": "rh4663",
+"max": 555,
+"minted": 208
+},
+"0x29ddb8d590c209c0cbf1c3209f048e78d61ffa9e": {
+"name": "memepit",
+"symbol": "rh4663",
+"max": 500,
+"minted": 198
+},
+"0x01f911ad4429a7902625e31ff1cbd42095384ed5": {
+"name": "NFT DROP35",
+"symbol": "rh4663",
+"max": 555,
+"minted": 198
+},
+"0x69b95e5f4d68da1e4700c172028b755dd8f5e840": {
+"name": "NFT DROP33",
+"symbol": "rh4663",
+"max": 1111,
+"minted": 193
+},
+"0x0f6f544c613a2460bf3d1486dc33013f5a85dc4c": {
+"name": "NFT DROP30",
+"symbol": "rh4663",
+"max": 1000,
+"minted": 193
+},
+"0x804c0a20ccf0cc43c386adb93b99a9b66304b6d7": {
+"name": "NFT DROP35",
+"symbol": "rh4663",
+"max": 2222,
+"minted": 193
+},
+"0xef1144960578397db8b7d8dd5901ce7a9390e696": {
+"name": "NFT DROP32",
+"symbol": "rh4663",
+"max": 2222,
+"minted": 193
+},
+"0x72b7c08a8aa780d9f96479e4fe840035f3706459": {
+"name": "NFT DROP31",
+"symbol": "rh4663",
+"max": 1111,
+"minted": 193
 }
 }
