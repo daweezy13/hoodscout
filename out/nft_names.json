@@ -6347,5 +6347,77 @@
 "symbol": "rh4663",
 "max": 1111,
 "minted": 193
+},
+"0x80e9088dfc071f089c5842a021cd014715d7d079": {
+"name": "20 Isekai Worlds - Door No.4 D",
+"symbol": "20D4",
+"max": 1111,
+"minted": 1111
+},
+"0xc3fad0f6321a40afef7f6b802fc99664c13e4a8b": {
+"name": "Moody Panther Gang",
+"symbol": "MPG",
+"max": 4663,
+"minted": 1076
+},
+"0xf8391293f5674a52e20bfa951811d02dc1d119bd": {
+"name": "FINONAUTS",
+"symbol": "Robinhood ch",
+"max": 888,
+"minted": 612
+},
+"0x800a8779ce18a367403ae62095802602894868e4": {
+"name": "GB ANIMALS",
+"symbol": "GBANIMALS",
+"max": 10000,
+"minted": 2027
+},
+"0x1eda96df9422d245b75038e0720eb5e456cb35a0": {
+"name": "Bitmonk",
+"symbol": "BITMONK",
+"max": 2222,
+"minted": 1500
+},
+"0xa7f3fe42db3cf4eadb87844e95a32b1e4c91d5f4": {
+"name": "HOODCROWAVE",
+"symbol": "HWAVE",
+"max": 1111,
+"minted": 779
+},
+"0x2812ba8927a88dd6200bcef2b8c6372384a9de9f": {
+"name": "20 Isekai Worlds - Door No.6 V",
+"symbol": "20D6",
+"max": 1111,
+"minted": 304
+},
+"0x504690eef8ab5df40926a691ba1d19586c9fb27f": {
+"name": "Yoodles Pets",
+"symbol": "Rh",
+"max": 1000,
+"minted": 369
+},
+"0xd0cdddedaae491c9fc2871d0587e5ced14ca0206": {
+"name": "FINONAUTS",
+"symbol": "Rh",
+"max": 1000,
+"minted": 368
+},
+"0x7352a3beec862ac9660ecdf422c645c9df3381f4": {
+"name": "officialnfts-161",
+"symbol": "rh4663",
+"max": 1111,
+"minted": 235
+},
+"0xde29a28b52c5d04c70d50f2238888c04be6cc9dc": {
+"name": "NFT DROP46",
+"symbol": "rh4663",
+"max": 1111,
+"minted": 230
+},
+"0xc7220c4ffdf0657d6e2c7eed8fa11af3aaafdb3b": {
+"name": "NFT DROP46",
+"symbol": "rh4663",
+"max": 1111,
+"minted": 230
 }
 }
