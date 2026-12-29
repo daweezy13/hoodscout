@@ -6419,5 +6419,77 @@
 "symbol": "rh4663",
 "max": 1111,
 "minted": 230
+},
+"0x5a53249c159479ec1d852ca0293ef0f731a23941": {
+"name": "Money Counters",
+"symbol": "MNYX",
+"max": 3000,
+"minted": 1932
+},
+"0x4ff1bb8eef52d53c1dd9c7164c5dcc820885849e": {
+"name": "Sgt. Stein",
+"symbol": "STEIN",
+"max": 1111,
+"minted": 1111
+},
+"0x290d7ff00ff9a5697ef514f9a442a2b68a5b9cd8": {
+"name": "Alienated",
+"symbol": "Alienated",
+"max": 2121,
+"minted": 253
+},
+"0x931f0ca66984f1777b0c53089e23a3425f12b809": {
+"name": "MOOLIES",
+"symbol": "moos",
+"max": 2000,
+"minted": 124
+},
+"0xe6c84e770228c1d75657c170804ddc94374aa1c7": {
+"name": "Mystix Pix",
+"symbol": "Rh",
+"max": 6666,
+"minted": 365
+},
+"0x9fd04f05fb474d7ddafb4ad1e4b40f3f68d18378": {
+"name": "Meow & Co v2 RH",
+"symbol": "MCvR",
+"max": 3333,
+"minted": 365
+},
+"0x17b8c93c6795669f5930a3e0f52413c612d71f64": {
+"name": "WIZHOOKSA",
+"symbol": "WZA",
+"max": 3333,
+"minted": 364
+},
+"0x7c61538ced5dabbfe9c106d20df83e325d1d66b1": {
+"name": "The Rotting Dogs",
+"symbol": "TRD",
+"max": 4444,
+"minted": 364
+},
+"0xd8a6d6b46e00fa54e61d52908e28fa954d18107a": {
+"name": "Hootly ",
+"symbol": "Hty",
+"max": 777,
+"minted": 364
+},
+"0xbc4ad9a276fe326bfc738d00c2bd71af0de3681d": {
+"name": "Meow & Co v2 RH",
+"symbol": "MCvR",
+"max": 2222,
+"minted": 364
+},
+"0x606c51ccddf4d45279f619b44a6461c07e0a3da6": {
+"name": "testt1",
+"symbol": "rh4663",
+"max": 1111,
+"minted": 228
+},
+"0x6e07aa848821caf40fc22cbd065ed0e22a87ff30": {
+"name": "HoodVerse",
+"symbol": "HVER",
+"max": 10000,
+"minted": 294
 }
 }
